@@ -1,0 +1,63 @@
+<svg width="1200" height="240" viewBox="0 0 1200 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d0e12"/>
+      <stop offset="50%" stop-color="#111215"/>
+      <stop offset="100%" stop-color="#0f1519"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#e5a852"/>
+      <stop offset="70%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="250" y1="70" x2="950" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="70%" stop-color="#f3f4f6"/>
+      <stop offset="100%" stop-color="#e5a852"/>
+    </linearGradient>
+    <radialGradient id="glowGold" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 40) rotate(25) scale(360 180)">
+      <stop stop-color="#e5a852" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#e5a852" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(990 200) rotate(-15) scale(380 190)">
+      <stop stop-color="#2dd4bf" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="240" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#glowGold)"/>
+  <rect width="1200" height="240" rx="14" fill="url(#glowTeal)"/>
+
+  <!-- Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="13.5" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+
+  <!-- Tech Corner Brackets -->
+  <path d="M26 42 V26 H42" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M1158 26 H1174 V42" stroke="#2dd4bf" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M26 198 V214 H42" stroke="#e5a852" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M1158 214 H1174 V198" stroke="#e5a852" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Top Pill -->
+  <rect x="442" y="34" width="316" height="28" rx="14" fill="#17181d" stroke="rgba(45,212,191,0.35)" stroke-width="1"/>
+  <circle cx="464" cy="48" r="4" fill="#e5a852"/>
+  <text x="606" y="52.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4" fill="#2dd4bf">LEVEL-4 TERM-2  •  IRE, UFTB</text>
+
+  <!-- Name -->
+  <text x="600" y="122" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" letter-spacing="0.5" fill="url(#nameGrad)">Aar Raisatunnesa Hridika</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="160" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#60a5fa">IoT &amp; Robotics Engineering  •  Edge AI  •  Smart Systems Researcher</text>
+
+  <!-- Tags Row -->
+  <text x="600" y="196" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="0.8" fill="#9ca3af">IEEE RAAICON 2025 Co-Author   •   ESP32 &amp; TensorFlow Lite   •   Environmental IoT</text>
+
+  <!-- Bottom Accent Line -->
+  <rect x="120" y="236" width="960" height="4" rx="2" fill="url(#accentLine)"/>
+</svg>

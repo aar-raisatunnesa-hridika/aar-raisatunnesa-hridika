@@ -1,16 +1,16 @@
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=aar-raisatunnesa-hridika&label=Profile%20views&color=0891b2&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=aar-raisatunnesa-hridika&label=Profile%20views&color=e5a852&style=flat" alt="Profile Views" />
 </p>
 
 <!-- Optional: Replace with your custom banner image in assets/banner.png -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0891b2,100:10b981&height=200&section=header&text=Aar%20Raisatunnesa%20Hridika&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=IoT%20%26%20Robotics%20Engineering%20%7C%20Edge%20AI%20%26%20Research&descAlignY=58&descSize=18" width="100%" alt="Aar Raisatunnesa Hridika Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111215,50:e5a852,100:2dd4bf&height=200&section=header&text=Aar%20Raisatunnesa%20Hridika&fontSize=38&fontColor=fdfbf7&fontAlignY=38&desc=IoT%20%26%20Robotics%20Engineering%20%7C%20Edge%20AI%20%26%20Research&descAlignY=58&descSize=18" width="100%" alt="Aar Raisatunnesa Hridika Banner" />
 </p>
 
 <h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/raisatunnesa-hridika-0960593ba">Aar Raisatunnesa Hridika</a> 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=IoT+%26+Robotics+Engineering+Student+(4th+Year%2C+Term+2);University+of+Frontier+Technology%2C+Bangladesh;IEEE+RAAICON+2025+Co-Author;Smart+Healthcare+%7C+Edge+AI+%7C+Environmental+IoT" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=E5A852&center=true&vCenter=true&width=650&lines=IoT+%26+Robotics+Engineering+Student+(4th+Year%2C+Term+2);University+of+Frontier+Technology%2C+Bangladesh;IEEE+RAAICON+2025+Co-Author;Smart+Healthcare+%7C+Edge+AI+%7C+Environmental+IoT" alt="Typing SVG" />
 </p>
 
 <img align="right" hspace="25"
@@ -195,10 +195,10 @@
 
 <div align="center">
 
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aar-raisatunnesa-hridika&theme=github_dark&bg_color=0f172a&title_color=22D3EE&text_color=E2E8F0&border_color=0891B2&icon_color=10B981" alt="Profile Details" />
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aar-raisatunnesa-hridika&theme=github_dark&bg_color=0f172a&title_color=22D3EE&text_color=E2E8F0&border_color=0891B2&icon_color=10B981" alt="GitHub Stats" />
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aar-raisatunnesa-hridika&theme=github_dark&bg_color=0f172a&title_color=22D3EE&text_color=E2E8F0&border_color=0891B2&icon_color=10B981" alt="Repos per Language" />
-<img height="169em" src="https://streak-stats.demolab.com/?user=aar-raisatunnesa-hridika&background=0F172A&border=0891B2&stroke=0891B2&ring=10B981&fire=22D3EE&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=22D3EE&dates=6EE7B7" alt="GitHub Streak" />
+<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aar-raisatunnesa-hridika&theme=github_dark&bg_color=111215&title_color=E5A852&text_color=F3F4F6&border_color=2DD4BF&icon_color=E5A852" alt="Profile Details" />
+<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aar-raisatunnesa-hridika&theme=github_dark&bg_color=111215&title_color=E5A852&text_color=F3F4F6&border_color=2DD4BF&icon_color=E5A852" alt="GitHub Stats" />
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aar-raisatunnesa-hridika&theme=github_dark&bg_color=111215&title_color=E5A852&text_color=F3F4F6&border_color=2DD4BF&icon_color=E5A852" alt="Repos per Language" />
+<img height="169em" src="https://streak-stats.demolab.com/?user=aar-raisatunnesa-hridika&background=111215&border=2DD4BF&stroke=2DD4BF&ring=E5A852&fire=2DD4BF&currStreakNum=FDFBF7&sideNums=F3F4F6&currStreakLabel=E5A852&sideLabels=E5A852&dates=2DD4BF" alt="GitHub Streak" />
 
 </div>
 
@@ -230,12 +230,12 @@
   </a>
   &nbsp;
   <a href="https://aar-raisatunnesa-hridika.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-E5A852?style=for-the-badge&logo=googlechrome&logoColor=111215" alt="Portfolio" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0891b2,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:e5a852,100:111215&height=100&section=footer" width="100%" alt="Footer" />
   <br/>
   <i>"Building intelligent IoT & robotics solutions that connect hardware, AI, and real-world impact."</i>
 </p>

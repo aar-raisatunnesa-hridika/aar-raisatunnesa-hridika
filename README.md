@@ -2,9 +2,9 @@
   <img src="https://komarev.com/ghpvc/?username=aar-raisatunnesa-hridika&label=Profile%20views&color=e5a852&style=flat" alt="Profile Views" />
 </p>
 
-<!-- Optional: Replace with your custom banner image in assets/banner.png -->
+<!-- Custom Local SVG Banner (always loads reliably on GitHub) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111215,50:e5a852,100:2dd4bf&height=200&section=header&text=Aar%20Raisatunnesa%20Hridika&fontSize=38&fontColor=fdfbf7&fontAlignY=38&desc=IoT%20%26%20Robotics%20Engineering%20%7C%20Edge%20AI%20%26%20Research&descAlignY=58&descSize=18" width="100%" alt="Aar Raisatunnesa Hridika Banner" />
+  <img src="assets/banner.svg?v=1" width="100%" alt="Aar Raisatunnesa Hridika Banner" />
 </p>
 
 <h1 align="center">Hi there, I'm <a href="https://www.linkedin.com/in/raisatunnesa-hridika-0960593ba">Aar Raisatunnesa Hridika</a> 👋</h1>
@@ -235,7 +235,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2dd4bf,50:e5a852,100:111215&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="assets/footer.svg?v=1" width="100%" alt="Footer" />
   <br/>
   <i>"Building intelligent IoT & robotics solutions that connect hardware, AI, and real-world impact."</i>
 </p>

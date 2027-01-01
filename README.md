@@ -115,7 +115,7 @@
         <img src="https://img.shields.io/badge/AI%2FML-AQI%20Prediction-0891B2?style=flat-square" />
         <img src="https://img.shields.io/badge/Review%20Paper-Published-6366F1?style=flat-square" />
       </p>
-      <p>📖 <a href="#-research--publications"><b>Publication Details</b></a> &bull; <!-- ADD REPO / PAPER LINK --></p>
+      <p>📖 <a href="https://journals.noesispub.com/index.php/jcste/article/view/172"><b>Published Paper (JCSTE)</b></a> &bull; 💻 <a href="https://github.com/rakibdipu/NirmalNode"><b>NirmalNode Repo</b></a></p>
     </td>
   </tr>
 
@@ -169,10 +169,28 @@
 
 </details>
 
-### 2. IoT and AI-Based Air Quality Monitoring, Prediction, and Localized Purification Systems in Developing Countries: A Review
-- **Co-Author:** **Aar Raisatunnesa Hridika** <!-- ADD FULL AUTHOR LIST & DIRECT DOI LINK -->
-- **Venue:** *Journal of Computer Science and Technological Enquiry*
+### 2. IoT and AI-Based Air Quality Monitoring, Prediction, and Localized Purification Systems in Developing Countries: A Review (2018–2026)
+- **Authors:** MD Rakib Hassan Dipu, **Aar Raisatunnesa Hridika** *(Supervisor: Md. Ashiqussalehin)*
+- **Venue:** *Journal of Computer Science and Technological Enquiry (JCSTE)*, Volume 2, Issue 2 (2026) · [Read Published Paper](https://journals.noesispub.com/index.php/jcste/article/view/172)
+- **Repository:** [rakibdipu/NirmalNode](https://github.com/rakibdipu/NirmalNode)
 - **Focus:** Low-cost IoT air quality sensing, ML/DL-based AQI forecasting, and localized air purification strategies for developing regions.
+
+<details>
+<summary><b>📑 Click to expand BibTeX Citation</b></summary>
+
+```bibtex
+@article{dipu2026jcste_aqi,
+  author  = {Dipu, MD Rakib Hassan and Hridika, Aar Raisatunnesa},
+  title   = {IoT and AI-Based Air Quality Monitoring, Prediction, and Localized Purification Systems in Developing Countries: A Review (2018--2026)},
+  journal = {Journal of Computer Science and Technological Enquiry (JCSTE)},
+  volume  = {2},
+  number  = {2},
+  year    = {2026},
+  url     = {https://journals.noesispub.com/index.php/jcste/article/view/172}
+}
+```
+
+</details>
 
 <!-- ADD MORE PUBLICATIONS HERE -->
 
